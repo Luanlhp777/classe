@@ -1,0 +1,4 @@
+Objeto
+Classe
+
+o operador this referencia o objeto
